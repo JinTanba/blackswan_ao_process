@@ -1,0 +1,39 @@
+{
+  "name": "ao-aia-client",
+  "version": "0.1.0",
+  "description": "TypeScript client for AO-AIA workflow orchestration system",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "ao",
+    "arweave",
+    "ai",
+    "workflow",
+    "orchestration",
+    "llm"
+  ],
+  "author": "AO-AIA Team",
+  "license": "MIT",
+  "dependencies": {
+    "@permaweb/aoconnect": "^0.0.56",
+    "ulid": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}

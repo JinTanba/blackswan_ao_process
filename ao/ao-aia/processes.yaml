@@ -1,0 +1,22 @@
+## AoForm Configuration for AO-AIA System
+## This file is used to configure the AoForm package
+## For more information, visit https://github.com/Autonomous-Finance/aoform
+
+# FlowRegistry Process - Main coordinator
+- name: ao-aia-flow-registry
+  file: build/process.lua
+  scheduler: _GQ33BkPtZrqxA84vM8Zk-N2aO0toNNu_C-l-rawrBA
+  module: bkjb55i07GUCUSWROtKK4HU1mBS_X0TyH3M5jMV6aPg
+  tags:
+    - name: Authority
+      value: fcoN_xJeisVsPXA-trzVAuIiqO3ydLQxM-L4XbrQKzY
+    - name: Name
+      value: ao-aia-flow-registry
+    - name: App-Name
+      value: ao-aia
+    - name: Spec-Version
+      value: v1
+    - name: Process-Type
+      value: FlowRegistry
+    - name: Powered-By
+      value: ao-aia
